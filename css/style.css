@@ -546,52 +546,11 @@ ol.type li a.active {
     color: #d1d1d1;
 }
 
-/* Contact Section */
-#tf-contact {
-    padding: 80px 0;
-}
-
 label {
     float: left;
     font-size: 12px;
     font-weight: 400;
     font-family: 'Open Sans', sans-serif;
-}
-/*
-#tf-contact .form-control {
-    display: block;
-    width: 100%;
-    padding: 6px 12px;
-    font-size: 14px;
-    line-height: 1.42857143;
-    color: #555;
-    background-color: #fff;
-    background-image: none;
-    border: 1px solid #ccc;
-    border-radius: 2px;
-    -webkit-box-shadow: none;
-    box-shadow: none;
-    -webkit-transition: none;
-    -o-transition: none;
-    transition: none;
-}
-*/
-
-#tf-contact .form-control:focus {
-    border-color: inherit;
-    outline: 0;
-    -webkit-box-shadow: transparent;
-    box-shadow: transparent;
-}
-
-button.btn.tf-btn.btn-default {
-    float: right;
-    background: #FCAC45;
-    border: 0;
-    border-radius: 0;
-    padding: 10px 40px;
-    color: #ffffff;
-    text-transform: uppercase;
 }
 
 .btn:active, .btn.active {
@@ -652,62 +611,6 @@ nav#footer p {
 
 a.hovereffects:hover {
     color: brown;
-}
-
-.btnemail {
-    border: 0 solid;
-    box-shadow: inset 0 0 20px rgba(255, 255, 255, 0);
-    outline: 1px solid;
-    outline-color: rgba(255, 255, 255, .75);
-    outline-offset: 0px;
-    text-shadow: none;
-    transition: all 1250ms cubic-bezier(0.19, 1, 0.22, 1);
-}
-
-.btnemail:hover {
-    border: 1px solid;
-    box-shadow: inset 0 0 20px rgba(255, 255, 255, .75), 0 0 20px rgba(255, 255, 255, .2);
-    outline-color: rgba(255, 255, 255, 0);
-    outline-offset: 15px;
-    text-shadow: 1px 1px 2px #427388;
-}
-
-
-#tf-contact .form-control,
-#tf-contact .form-group .form-control {
-    border: 0;
-    background-image: linear-gradient(#FCAC45, #FCAC45), linear-gradient(#D2D2D2, #D2D2D2);
-    background-size: 0 2px, 100% 1px;
-    background-repeat: no-repeat;
-    background-position: center bottom, center calc(100% - 1px);
-    background-color: transparent;
-    transition: background 0s ease-out;
-    float: none;
-    box-shadow: none;
-    border-radius: 0;
-    font-weight: 400;
-}
-
-#tf-contact .form-group {
-    padding-bottom: 7px;
-    margin: 27px 0 0 0;
-}
-#tf-contact .form-group .form-control {
-    margin-bottom: 7px;
-    min-height: 125px;
-}
-
-
-#tf-contact .input-group .input-group-addon {
-    border: 0;
-    background: transparent;
-    padding: 12px 15px 0;
-}
-#tf-contact .form-group.label-static label.control-label, .form-group.label-floating.is-focused label.control-label, .form-group.label-floating:not(.is-empty) label.control-label {
-    top: -28px;
-    left: 0;
-    font-size: 11px;
-    line-height: 1.07143;
 }
 
 .dropdown {
